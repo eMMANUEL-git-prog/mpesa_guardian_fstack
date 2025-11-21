@@ -1,0 +1,28 @@
+{
+  "app": {
+    "[project]/Downloads/fintech-solution-m-pesa-guardian/app/_not-found/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    ],
+    "[project]/Downloads/fintech-solution-m-pesa-guardian/app/dashboard/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    ],
+    "[project]/Downloads/fintech-solution-m-pesa-guardian/app/dashboard/test-transaction/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    ],
+    "[project]/Downloads/fintech-solution-m-pesa-guardian/app/dashboard/transactions/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    ],
+    "[project]/Downloads/fintech-solution-m-pesa-guardian/app/login/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    ],
+    "[project]/Downloads/fintech-solution-m-pesa-guardian/app/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    ],
+    "[project]/Downloads/fintech-solution-m-pesa-guardian/app/register/page": [
+      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
